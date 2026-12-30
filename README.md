@@ -1,4 +1,4 @@
-# foundry-lab
+# foundry-learning
 
 A simple demo project built with Foundry for learning Solidity smart contract development.
 
